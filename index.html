@@ -637,8 +637,11 @@ document.addEventListener('DOMContentLoaded', donCalc);
 <style>
   .gal-cap{position:absolute;left:0;right:0;bottom:0;margin:0;padding:.7rem 1.2rem;background:linear-gradient(180deg,transparent,rgba(1,57,12,.85));color:#fff;font-size:.95rem;font-style:italic;text-align:center}
   .gal-slide{position:relative}
-  #gal-dots button,#vol-dots button{width:11px;height:11px;border-radius:50%;border:none;background:rgba(255,255,255,.5);cursor:pointer;padding:0;transition:.2s}
-  #gal-dots button.on,#vol-dots button.on{background:var(--gold)}
+  #gal-dots button{width:11px;height:11px;border-radius:50%;border:none;background:rgba(255,255,255,.5);cursor:pointer;padding:0;transition:.2s}
+  #gal-dots button.on{background:var(--gold)}
+  #vol-dots button{width:11px;height:11px;border-radius:50%;border:none;background:rgba(1,57,12,.30);cursor:pointer;padding:0;transition:.2s}
+  #vol-dots button:hover{background:rgba(1,57,12,.55)}
+  #vol-dots button.on{background:var(--gold-soft)}
   #gal-prev:hover,#gal-next:hover{background:rgba(1,57,12,.9)}
 </style>
 <script>
